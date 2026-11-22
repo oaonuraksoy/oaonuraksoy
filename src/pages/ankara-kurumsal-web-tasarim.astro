@@ -21,6 +21,14 @@ const faqs = [
   {
     question: "Proje sürecinde kiminle çalışacağım ve bakım maliyetleri nasıl olacak?",
     answer: "Geleneksel ajansların aksine aracı satış temsilcileri, müşteri yöneticileri veya junior stajyerlerle değil; doğrudan sistemin mimarı olan Onur Aksoy ile çalışırsınız. Sunucu tarafında Cloudflare küresel uç ağı kullanıldığı için aylık ağır sunucu veya lisans yenileme maliyetleri oluşmaz. Sistem sıfır bakım borcu ve tam kaynak kod mülkiyetiyle teslim edilir."
+  },
+  {
+    question: "Ankara web tasarım ve kurumsal web sitesi fiyatları neye göre belirlenir, teslim süresi ne kadardır?",
+    answer: "Kurumsal web tasarım bütçesi hazır paket fiyatıyla değil teknik kapsamla belirlenir: toplam sayfa ve dil sayısı, ürün veya hekim kataloğu derinliği, GTIP/CAD indirme veya randevu/RFQ entegrasyonları ile içerik hazırlık kapsamı temel belirleyicilerdir. Standart kurumsal projeler 2 ile 4 hafta arasında, çok dilli B2B ihracat portalları ise modüler fazlarla 4 ile 6 hafta arasında sıfır yıllık eklenti lisansı yüküyle teslim edilir."
+  },
+  {
+    question: "Astro Zero-JS tabanlı statik bir kurumsal web sitesinde içerik ve ürün güncellemesi nasıl yapılır?",
+    answer: "Statik derleme mimarisi sitenin güncellenemeyeceği anlamına gelmez. Kurumsal ekibiniz için tanımlanan yapılandırılmış içerik koleksiyonları veya başsız (headless) yönetim akışı sayesinde yeni hizmet, duyuru, ürün ve blog içerikleri dakikalar içinde yayınlanır; üstelik WordPress eklenti güncellemelerinde sık görülen site çökmesi ve güvenlik açığı riskleri oluşmaz."
   }
 ];
 
@@ -335,6 +343,75 @@ const ogImage = "https://onuraksoy.com.tr/images/services/ankara-kurumsal-web-ta
               Tam Vaka Analizini İncele &rarr;
             </a>
             <a href="/about/" class="text-text-dim hover:text-gold-highlight font-medium transition-colors">Sistem Mimarisi & Biyografi &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4-Step Web Design Process -->
+    <section class="mb-16 space-y-6">
+      <div class="mb-2">
+        <span class="text-xs font-mono uppercase tracking-widest text-gold-tungsten font-semibold block mb-1">
+          Süreç & Teslim Çerçevesi
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-text-primary">
+          Ankara Web Tasarım Süreci: Keşiften Canlı Yayına 4 Aşama
+        </h2>
+        <p class="text-sm text-text-muted mt-1">
+          Çankaya, ODTÜ Teknokent, Bilkent Cyberpark, OSTİM ve İvedik merkezli kurumlarla yüz yüze veya çevrim içi keşiften başlayarak şeffaf, ölçülebilir teslim aşamaları.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 pt-2">
+        <div class="p-5 rounded-xl bg-obsidian-surface border border-obsidian-border flex flex-col justify-between">
+          <div>
+            <span class="text-[11px] font-mono text-gold-tungsten font-bold tracking-wider">01 · Keşif & Bilgi Mimarisi</span>
+            <h3 class="text-base font-semibold text-text-primary mt-2 mb-2">Arama Niyeti & Site Haritası</h3>
+            <p class="text-xs text-text-muted leading-relaxed">
+              Hedef müşteri arama niyeti, rakip hız/SEO ölçümü, çok dilli sayfa hiyerarşisi ve teklif dönüşüm akışının belirlenmesi.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-obsidian-border/50 text-[11px] font-mono text-gold-highlight">
+            2-3 iş günü
+          </div>
+        </div>
+
+        <div class="p-5 rounded-xl bg-obsidian-surface border border-obsidian-border flex flex-col justify-between">
+          <div>
+            <span class="text-[11px] font-mono text-gold-tungsten font-bold tracking-wider">02 · Özgün UI/UX & Mobil Tasarım</span>
+            <h3 class="text-base font-semibold text-text-primary mt-2 mb-2">Sıfır Şablon Görsel Kimlik</h3>
+            <p class="text-xs text-text-muted leading-relaxed">
+              Hazır tema klonları yerine markaya özgü arayüz, mobil öncelikli okunabilirlik ve sıfır kayma (0.00 CLS) yerleşim disiplini.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-obsidian-border/50 text-[11px] font-mono text-gold-highlight">
+            1 hafta
+          </div>
+        </div>
+
+        <div class="p-5 rounded-xl bg-obsidian-surface border border-obsidian-border flex flex-col justify-between">
+          <div>
+            <span class="text-[11px] font-mono text-gold-tungsten font-bold tracking-wider">03 · Astro Zero-JS & Teknik SEO</span>
+            <h3 class="text-base font-semibold text-text-primary mt-2 mb-2">Semantik Derleme & Şema</h3>
+            <p class="text-xs text-text-muted leading-relaxed">
+              Temiz statik HTML derleme, karşılıklı hreflang, tekil Schema.org @graph, llms.txt ve kurumsal teklif/randevu bağlantıları.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-obsidian-border/50 text-[11px] font-mono text-gold-highlight">
+            1-2 hafta
+          </div>
+        </div>
+
+        <div class="p-5 rounded-xl bg-obsidian-surface border border-obsidian-border flex flex-col justify-between">
+          <div>
+            <span class="text-[11px] font-mono text-gold-tungsten font-bold tracking-wider">04 · Denetim, Edge Yayını & Devir</span>
+            <h3 class="text-base font-semibold text-text-primary mt-2 mb-2">Hız Doğrulaması & Mülkiyet</h3>
+            <p class="text-xs text-text-muted leading-relaxed">
+              100/100 Core Web Vitals doğrulaması, Cloudflare Edge yayını, tam kaynak kod ve içerik yönetim rehberinin kuruma devri.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-obsidian-border/50 text-[11px] font-mono text-emerald-400">
+            2-4. hafta sonu
           </div>
         </div>
       </div>

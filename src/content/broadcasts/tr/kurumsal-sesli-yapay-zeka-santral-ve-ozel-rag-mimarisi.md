@@ -19,6 +19,8 @@ faqs:
     answer: "Serbest üretken modeller telefonda gerçek dışı indirimler veya yetkisiz randevu taahhütleri uydurabilir. Model Context Protocol (MCP) ve deterministik durum makineleri, dil modelini serbest bir karar mercii olmaktan çıkarıp katı bir araç yürütücüsüne dönüştürür. Randevu kaydı veya bakiye güncellemesi gibi her kritik eylem, derleme anı tip sözleşmeleri ve şema doğrulama kapılarından geçmeden veritabanına işlenemez."
   - question: "Hibrit ve yerel yük devretme (failover) mimarisi, dakika başına ücretlendiren bulut SaaS sarmalayıcılarına kıyasla 5 yıllık TCO maliyetini nasıl düşürür?"
     answer: "Aylık dakika başı tarife uygulayan üçüncü parti SaaS servisleri, çağrı hacmi arttıkça üstel maliyet patlamalarına yol açar. Kendi PBX altyapınızla entegre çalışan hibrit veya yerel öncelikli model, sabit donanım yatırımı ve açık kaynaklı SIP bileşenleriyle ölçeklenir. İnternet kesintisinde dahi yerel santral yönlendirmesi kesintisiz sürer ve 5 yıllık toplam sahip olma maliyetinde yüzde 70'in üzerinde doğrudan tasarruf sağlar."
+  - question: "Mevcut kurumsal telefon numaramızı veya santralimizi değiştirmeden sesli yapay zeka santral sistemine geçebilir miyiz?"
+    answer: "Evet. Sesli yapay zeka santral mimarisi mevcut sabit hatlarınızı veya numara bloklarınızı taşımanızı gerektirmez. Asterisk, FreeSWITCH, 3CX, Karel IP santral veya bulut santral altyapılarınıza standart SIP Trunk ya da dahili yönlendirme (örneğin 9'u tuşlama akışı) üzerinden bağlanır ve mevcut çağrı düzeninizi bozmadan kademeli olarak devreye alınır."
 ---
 
 ## Giriş: Tuşlamalı Menülerin Sonu ve Kurumsal Çağrı İflası
@@ -116,14 +118,35 @@ Mimariyi stokastik kod üretiminden ve gevşek sarmalayıcılardan koruma prensi
 
 ---
 
-## 5. Hibrit Yük Devretme ve 5 Yıllık Maliyet Analizi (TCO)
+## 5. Mevcut Kurumsal Santrallerle (PBX / SIP Trunk) Entegrasyon Topolojisi
 
-Çağrı merkezlerinde teknoloji seçimi yapılırken sıklıkla yapılan hata, ilk ayın deneme faturalarına bakarak karar vermektir. Ayda birkaç yüz arama alan küçük bir işletme için dakika başı 0.15 - 0.30 dolar isteyen kiralık SaaS servisleri cazip görünebilir.
+Kurumsal karar vericilerin sesli yapay zeka santral geçişlerinde en sık sorduğu soru, yıllardır bilinen sabit hat numaralarının veya mevcut çağrı merkezi altyapısının değişmek zorunda olup olmadığıdır. Egemen SIP mimarisinde numara taşıma, operatör değişikliği veya mevcut santral donanımının çöpe atılması gerekmez.
 
-Ancak günde binlerce çağrı alan, ortalama çağrı süresi 3-4 dakika olan kurumsal bir yapıda bu hesap hızla sürdürülemez bir finansal kara deliğe dönüşür:
+Asistan; mevcut santralinizin arkasında standart bir SIP dahili abonesi veya SIP Trunk yönlendirmesi olarak konumlanır. Böylece yoğun saatlerde, mesai dışında veya belirli bir tuşlama dalında (örneğin "9'u Tuşlayın" akışında) çağrılar mevcut telefon düzeniniz hiç bozulmadan yapay zeka katmanına aktarılır.
 
-- **Kiralık SaaS Modeli:** Günde 2.000 çağrı x 3 dakika = Günlük 6.000 dakika. Dakikası 0.20 dolardan günlük 1.200 dolar, aylık 36.000 dolar, 5 yılda ise 2.1 milyon doları aşan saf altyapı kirası demektir. Üstelik şirket hiçbir teknolojik mülkiyete sahip olamaz.
+| Santral Altyapısı | Bağlantı Yöntemi | Numara Değişikliği | Öne Çıkan Kullanım Senaryosu |
+|---|---|---|---|
+| **Asterisk / FreeSWITCH** | Yerel SIP Trunk veya ARI / ESL köprüsü | Gerekmez | Düşük gecikmeli çağrı triyajı, kayıt ve özel ERP/HBYS sorgusu |
+| **3CX / Kurumsal IP PBX** | Dahili SIP uzantısı veya kuyruk yönlendirme | Gerekmez | Mesai dışı karşılama, departman ön yönlendirme ve randevu teyidi |
+| **Karel / Fiziksel IP Santral** | Yerel ağ SIP Gateway veya dahili kanal | Gerekmez | Çok şubeli şirketlerde mevcut PSTN hatlarını koruyarak sesli otomasyon |
+| **Bulut Santral (SIP Destekli)** | Şifreli TLS/SRTP SIP Trunk yönlendirmesi | Gerekmez | Kampanya veya destek hatlarında taşan çağrı kuyruğunu eritme |
+
+---
+
+## 6. Hibrit Yük Devretme ve 5 Yıllık Maliyet Analizi (TCO)
+
+Çağrı merkezlerinde teknoloji seçimi yapılırken sıklıkla yapılan hata, ilk ayın deneme faturalarına bakarak karar vermektir. Ayda birkaç yüz arama alan küçük bir işletme için dakika başı 0.15 - 0.30 USD isteyen kiralık SaaS servisleri cazip görünebilir.
+
+Ancak günde yüzlerce veya binlerce çağrı alan, ortalama çağrı süresi 3 dakika olan kurumsal bir yapıda bu hesap hızla sürdürülemez bir finansal kara deliğe dönüşür:
+
+- **Kiralık SaaS Modeli:** Günde 2.000 çağrı x 3 dakika = Günlük 6.000 dakika. Dakikası 0.20 USD tarife ile günlük 1.200 USD, aylık 36.000 USD, 5 yılda ise 2.16 milyon USD'yi aşan saf altyapı kirası demektir. Üstelik şirket hiçbir teknolojik mülkiyete sahip olamaz.
 - **Egemen Deterministik Mimari:** Kurum bünyesinde konuşlandırılan özel donanım ve yerel açık kaynak santral yığını (Asterisk / SIP), optimize edilmiş çıkarım sunucuları ve doğrudan API token maliyetleriyle çalışır. İlk kurulum ve donanım yatırımı yapıldıktan sonra aylık operasyonel maliyet sabit kalır ve 5 yıllık toplam sahip olma maliyetinde yüzde 70'in üzerinde doğrudan tasarruf sağlar.
+
+| Günlük Çağrı Hacmi (Ort. 3 dk) | Yıllık Toplam Dakika | Kiralık SaaS 5 Yıllık Kira (0.20 USD/dk) | Egemen Yerel / Hibrit SIP Mimarisi | 5 Yıllık Doğrudan TCO Avantajı |
+|---|---|---|---|---|
+| **500 Çağrı / Gün** | 547.500 dk | 547.500 USD | Sabit kurulum + düşük token/hat maliyeti | **%70+ tasarruf** ve tam veri mülkiyeti |
+| **2.000 Çağrı / Gün** | 2.190.000 dk | 2.190.000 USD | Ölçeklenen yerel PBX + ayrık RAG kümesi | **%75+ tasarruf** ve sıfır dakika cezası |
+| **5.000 Çağrı / Gün** | 5.475.000 dk | 5.475.000 USD | Kurum içi yedekli SIP + hibrit çıkarım | **%80+ tasarruf** ve kesintisiz SLA |
 
 Ayrıca hibrit mimari, internet bağlantısı veya dış API sağlayıcıları çöktüğünde devreye giren katı bir **Yük Devretme (Failover)** protokolüne sahiptir. Harici model yanıt vermediğinde santral kilitlenmez; çağrı anında kurum içindeki yerel bir yedek modele aktarılır veya önceden tanımlanmış kurumsal operatör dahili numarasına yönlendirilir.
 

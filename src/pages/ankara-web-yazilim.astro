@@ -21,10 +21,18 @@ const faqs = [
   {
     question: "Kurumsal bilgi işlem (IT) ve siber güvenlik denetimlerinden nasıl geçiyorsunuz?",
     answer: "Geliştirdiğim sistemler OWASP Top 10 güvenlik standartlarına, KVKK uyumuna ve Zero-Trust prensiplerine göre yapılandırılır. Açık kaynak kod denetimleri (audit), katı içerik güvenlik politikaları (CSP) ve rol tabanlı erişim yetkilendirmeleriyle kurumsal IT birimlerinin onayından eksiksiz geçer."
+  },
+  {
+    question: "Bir işletme ne zaman hazır paket program yerine özel yazılım geliştirme tercih etmelidir?",
+    answer: "Günlük operasyonlar Excel tablolarına ve WhatsApp yazışmalarına taştıysa, mevcut ERP, muhasebe, kargo, POS veya saha uygulamaları birbiriyle konuşmuyorsa ya da kullanıcı başına ödenen bulut abonelikleri büyüdükçe kârlılığı eritiyorsa özel yazılım geliştirme zorunlu hale gelir. Standart bir paket işinizi sorunsuz çözüyorsa keşif aşamasında bunu açıkça belirtir, gereksiz yazılım maliyetine girmenizi önlerim."
+  },
+  {
+    question: "Ankara özel yazılım geliştirme projelerinde teslim süresi ve maliyet modeli nasıl işler?",
+    answer: "Projeler ucu açık saatlik faturalarla değil, sınırları yazılı olarak netleştirilmiş fazlarla planlanır. Çekirdek iş akışını çözen ilk canlı sürüm (MVP) genellikle 4 ile 8 hafta arasında devreye alınır; ERP köprüleri, mobil uygulamalar ve donanım entegrasyonları ölçülebilir ara teslimatlarla ilerler. Proje sonunda kaynak kod ve veritabanı mülkiyeti ek lisans bedeli olmaksızın şirketinize devredilir."
   }
 ];
 
-const title = "Ankara Web Yazılım & Özel Yazılım Çözümleri | Onur Aksoy";
+const title = "Ankara Özel Yazılım Geliştirme & Web Yazılım | Onur Aksoy";
 const name = "Ankara Web Yazılım, Özel Yazılım ve Kurumsal Yapay Zeka Otomasyonu";
 const description = "Ankara web yazılım, özel yazılım geliştirme, ERP/CRM entegrasyonu ve deterministik yapay zeka (MCP) otomasyonu. Hazır şablon değil, %100 kod mülkiyeti.";
 const counterpartUrl = "/en/ankara-custom-software-architecture/";
@@ -61,7 +69,7 @@ const ogImage = "https://onuraksoy.com.tr/images/services/ankara-web-yazilim.web
         <span>Özel Sistem Mühendisliği & Deterministik Kod</span>
       </div>
       <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-text-primary leading-tight mb-6">
-        Ankara Web Yazılım ve Özel Yazılım Çözümleri: Kurumsal ERP, API & Yapay Zeka Mimarisi
+        Ankara Özel Yazılım Geliştirme ve Kurumsal Web Yazılım Mimarisi
       </h1>
       <p class="text-lg sm:text-xl text-text-secondary leading-relaxed max-w-3xl font-normal">
         Hazır CMS şablonlarının tıkandığı yüksek eşzamanlı B2B portallar, ERP/stok entegrasyonları, yerel ağ masaüstü-web hibrit sistemleri ve kurumsal otomasyonlar için doğrudan sistem mimarı liderliğinde yazılım mühendisliği.
@@ -338,6 +346,73 @@ const ogImage = "https://onuraksoy.com.tr/images/services/ankara-web-yazilim.web
               <span class="text-obsidian-border">•</span>
               <a href="/projects/seo-lens/" class="text-text-dim hover:text-gold-highlight font-medium transition-colors">SEO Lens &rarr;</a>
             </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5-Step Custom Software Process -->
+    <section class="mb-16 space-y-6">
+      <div class="mb-2">
+        <span class="text-xs font-mono uppercase tracking-widest text-gold-tungsten font-semibold block mb-1">
+          Uçtan Uca Mühendislik Akışı
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-text-primary">
+          Ankara Özel Yazılım Geliştirme Süreci: Keşiften Kaynak Kod Devrine 5 Adım
+        </h2>
+        <p class="text-sm text-text-muted mt-1">
+          Belirsiz ajans süreçleri yerine her aşaması doğrulanabilir, sabit fazlı ve kurumsal bilgi işlem denetimine açık teslim disiplini.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4 pt-2">
+        <div class="p-5 rounded-xl bg-obsidian-surface border border-obsidian-border flex flex-col justify-between">
+          <div>
+            <span class="text-[11px] font-mono text-gold-tungsten font-bold tracking-wider">ADIM 01 · Keşif & Karar</span>
+            <h3 class="text-sm font-semibold text-text-primary mt-2 mb-2">Keşif & Karar Analizi</h3>
+            <p class="text-xs text-text-muted leading-relaxed">
+              Mevcut iş akışlarının incelenmesi, darboğazların tespiti ve hazır paket mi özel yazılım mı sorusunun dürüst yanıtlanması.
+            </p>
+          </div>
+        </div>
+
+        <div class="p-5 rounded-xl bg-obsidian-surface border border-obsidian-border flex flex-col justify-between">
+          <div>
+            <span class="text-[11px] font-mono text-gold-tungsten font-bold tracking-wider">ADIM 02 · Şema & API</span>
+            <h3 class="text-sm font-semibold text-text-primary mt-2 mb-2">Veri & Mimari Sözleşme</h3>
+            <p class="text-xs text-text-muted leading-relaxed">
+              Normalize veritabanı tasarımı, ERP/API entegrasyon sınırları (SAP, Logo, Mikro, e-Fatura, sanal POS) ve teknoloji seçimi.
+            </p>
+          </div>
+        </div>
+
+        <div class="p-5 rounded-xl bg-obsidian-surface border border-obsidian-border flex flex-col justify-between">
+          <div>
+            <span class="text-[11px] font-mono text-gold-tungsten font-bold tracking-wider">ADIM 03 · İnşa</span>
+            <h3 class="text-sm font-semibold text-text-primary mt-2 mb-2">Modüler Kodlama</h3>
+            <p class="text-xs text-text-muted leading-relaxed">
+              TypeScript, Rust veya .NET 8 üzerinde sıfır gizli eklenti yüküyle, haftalık canlı ara gösterimlerle geliştirme.
+            </p>
+          </div>
+        </div>
+
+        <div class="p-5 rounded-xl bg-obsidian-surface border border-obsidian-border flex flex-col justify-between">
+          <div>
+            <span class="text-[11px] font-mono text-gold-tungsten font-bold tracking-wider">ADIM 04 · Doğrulama</span>
+            <h3 class="text-sm font-semibold text-text-primary mt-2 mb-2">Test & Güvenlik</h3>
+            <p class="text-xs text-text-muted leading-relaxed">
+              Rol tabanlı yetki (RBAC), yük testi, OWASP Top 10 ve KVKK uyumluluk doğrulaması.
+            </p>
+          </div>
+        </div>
+
+        <div class="p-5 rounded-xl bg-obsidian-surface border border-obsidian-border flex flex-col justify-between">
+          <div>
+            <span class="text-[11px] font-mono text-emerald-400 font-bold tracking-wider">ADIM 05 · Mülkiyet</span>
+            <h3 class="text-sm font-semibold text-text-primary mt-2 mb-2">Canlı Geçiş & Kod Devri</h3>
+            <p class="text-xs text-text-muted leading-relaxed">
+              Kesintisiz kurulum, teknik dokümantasyon ve bağımsız Git deposuyla %100 kaynak kod devri.
+            </p>
           </div>
         </div>
       </div>

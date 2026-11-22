@@ -124,7 +124,7 @@
     "first": "2026-11-03T01:02:05+03:00"
   },
   "src/content/broadcasts/tr/kurumsal-sesli-yapay-zeka-santral-ve-ozel-rag-mimarisi.md": {
-    "last": "2026-11-22T12:30:00+03:00",
+    "last": "2026-11-22T12:45:00+03:00",
     "first": "2026-11-16T09:45:00+03:00"
   },
   "src/content/broadcasts/tr/kurumsal-web-siber-guvenlik-standartlari-2026.md": {
@@ -216,15 +216,15 @@
     "first": "2026-09-27T15:00:36+03:00"
   },
   "src/pages/ankara-kurumsal-web-tasarim.astro": {
-    "last": "2026-11-22T12:30:00+03:00",
+    "last": "2026-11-22T12:45:00+03:00",
     "first": "2026-11-04T23:19:08+03:00"
   },
   "src/pages/ankara-web-yazilim.astro": {
-    "last": "2026-11-13T23:55:00+03:00",
+    "last": "2026-11-22T12:45:00+03:00",
     "first": "2026-11-04T23:19:08+03:00"
   },
   "src/pages/ankara-yapay-zeka-otomasyonu.astro": {
-    "last": "2026-11-22T12:30:00+03:00",
+    "last": "2026-11-22T12:45:00+03:00",
     "first": "2026-11-13T23:55:00+03:00"
   },
   "src/pages/broadcasts/[...slug].astro": {
