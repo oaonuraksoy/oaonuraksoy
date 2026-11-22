@@ -22,6 +22,7 @@ export const GET: APIRoute = async () => {
   ];
 
   const broadcastSlugs = [
+    'llm-argumanlarinda-negatif-inanc-kaymasi',
     'sayfa-siralamasindan-varlik-mutabakatina',
     'kurumsal-sesli-yapay-zeka-santral-ve-ozel-rag-mimarisi',
     'sentetik-teknik-borc-ve-deterministik-mimari',
@@ -98,7 +99,7 @@ export const GET: APIRoute = async () => {
     }
   ];
 
-  // 5. Broadcasts TR & EN (All 13 technical broadcasts)
+  // 5. Broadcasts TR & EN (All 16 technical broadcasts)
   for (const slug of broadcastSlugs) {
     const img = `https://onuraksoy.com.tr/images/broadcasts/${slug}.webp`;
     pagesWithImages.push({

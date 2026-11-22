@@ -93,7 +93,8 @@ const broadcasts = defineCollection({
       title: z.string(),
       publicationDate: z.string(),
       pdfPath: z.string(),
-      zenodoRecordId: z.string(),
+      zenodoRecordId: z.string().optional(),
+      institution: z.string().optional(),
       language: z.string().default('en')
     }).optional(),
     featured: z.boolean().default(false),

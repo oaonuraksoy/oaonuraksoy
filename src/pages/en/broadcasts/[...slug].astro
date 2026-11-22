@@ -60,7 +60,7 @@ const citation = (item.data.doi && item.data.scholarlyPaper) ? {
   doi: item.data.doi,
   pdfUrl: `https://onuraksoy.com.tr${coLocatedPdfPath}`,
   abstractHtmlUrl: canonicalUrl,
-  technicalReportInstitution: 'oaHub Research & CERN Zenodo',
+  technicalReportInstitution: item.data.scholarlyPaper.institution || (item.data.doi.startsWith('10.5281/zenodo') ? 'oaHub Research & CERN Zenodo' : 'Preprints.org (MDPI AG)'),
   language: item.data.scholarlyPaper.language || 'en',
   keywords: item.data.tags
 } : undefined;
@@ -130,7 +130,7 @@ const citation = (item.data.doi && item.data.scholarlyPaper) ? {
               target="_blank"
               rel="noopener noreferrer"
               class="px-2 py-0.5 rounded bg-obsidian-surface border border-gold-tungsten/40 text-gold-highlight hover:border-gold-tungsten transition-colors"
-              title="Official CERN / Zenodo DataCite DOI Record"
+              title={item.data.doi.startsWith('10.5281/zenodo') ? 'Official CERN / Zenodo DataCite DOI Record' : 'Official Crossref DOI Record'}
             >
               DOI: {item.data.doi} ↗
             </a>

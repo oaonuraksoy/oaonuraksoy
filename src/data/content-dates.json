@@ -36,7 +36,7 @@
     "first": "2026-09-27T15:00:36+03:00"
   },
   "src/content.config.ts": {
-    "last": "2026-11-14T16:00:00+03:00",
+    "last": "2026-11-22T12:00:00+03:00",
     "first": "2026-09-27T15:00:36+03:00"
   },
   "src/content/broadcasts/en/ai-influencer-consistency-architecture.md": {
@@ -66,6 +66,10 @@
   "src/content/broadcasts/en/kurumsal-web-siber-guvenlik-standartlari-2026.md": {
     "last": "2026-11-05T00:25:50+03:00",
     "first": "2026-11-04T23:19:08+03:00"
+  },
+  "src/content/broadcasts/en/llm-argumanlarinda-negatif-inanc-kaymasi.md": {
+    "last": "2026-11-18T12:00:00+03:00",
+    "first": "2026-11-18T12:00:00+03:00"
   },
   "src/content/broadcasts/en/local-first-software.md": {
     "last": "2026-11-10T18:40:15+03:00",
@@ -126,6 +130,10 @@
   "src/content/broadcasts/tr/kurumsal-web-siber-guvenlik-standartlari-2026.md": {
     "last": "2026-11-10T13:18:38+03:00",
     "first": "2026-11-04T23:19:08+03:00"
+  },
+  "src/content/broadcasts/tr/llm-argumanlarinda-negatif-inanc-kaymasi.md": {
+    "last": "2026-11-18T12:00:00+03:00",
+    "first": "2026-11-18T12:00:00+03:00"
   },
   "src/content/broadcasts/tr/local-first-software.md": {
     "last": "2026-11-10T18:40:15+03:00",
@@ -196,7 +204,7 @@
     "first": "2026-11-14T16:00:00+03:00"
   },
   "src/data/identity.mjs": {
-    "last": "2026-11-11T00:04:27+03:00",
+    "last": "2026-11-22T12:00:00+03:00",
     "first": "2026-11-05T00:25:50+03:00"
   },
   "src/layouts/BaseLayout.astro": {
@@ -204,7 +212,7 @@
     "first": "2026-09-27T15:00:36+03:00"
   },
   "src/pages/about.astro": {
-    "last": "2026-11-13T23:55:00+03:00",
+    "last": "2026-11-22T12:00:00+03:00",
     "first": "2026-09-27T15:00:36+03:00"
   },
   "src/pages/ankara-kurumsal-web-tasarim.astro": {
@@ -220,7 +228,7 @@
     "first": "2026-11-13T23:55:00+03:00"
   },
   "src/pages/broadcasts/[...slug].astro": {
-    "last": "2026-11-13T23:55:00+03:00",
+    "last": "2026-11-22T12:00:00+03:00",
     "first": "2026-09-27T15:00:36+03:00"
   },
   "src/pages/broadcasts/index.astro": {
@@ -232,7 +240,7 @@
     "first": "2026-09-27T15:00:36+03:00"
   },
   "src/pages/en/about.astro": {
-    "last": "2026-11-13T23:55:00+03:00",
+    "last": "2026-11-22T12:00:00+03:00",
     "first": "2026-11-02T19:15:15+03:00"
   },
   "src/pages/en/ankara-b2b-web-architecture.astro": {
@@ -248,7 +256,7 @@
     "first": "2026-11-13T23:55:00+03:00"
   },
   "src/pages/en/broadcasts/[...slug].astro": {
-    "last": "2026-11-13T23:55:00+03:00",
+    "last": "2026-11-22T12:00:00+03:00",
     "first": "2026-11-02T19:15:15+03:00"
   },
   "src/pages/en/broadcasts/index.astro": {
@@ -276,11 +284,11 @@
     "first": "2026-09-27T15:00:36+03:00"
   },
   "src/pages/llms-full.txt.ts": {
-    "last": "2026-11-14T16:00:00+03:00",
+    "last": "2026-11-22T12:00:00+03:00",
     "first": "2026-09-27T15:00:36+03:00"
   },
   "src/pages/llms.txt.ts": {
-    "last": "2026-11-14T16:00:00+03:00",
+    "last": "2026-11-22T12:00:00+03:00",
     "first": "2026-09-27T15:00:36+03:00"
   },
   "src/pages/projects/[...slug].astro": {
@@ -300,7 +308,7 @@
     "first": "2026-11-02T19:15:15+03:00"
   },
   "src/pages/sitemap-images.xml.ts": {
-    "last": "2026-11-14T16:00:00+03:00",
+    "last": "2026-11-22T12:00:00+03:00",
     "first": "2026-09-27T15:00:36+03:00"
   },
   "src/pages/sitemap-video.xml.ts": {

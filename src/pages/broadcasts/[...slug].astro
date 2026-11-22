@@ -105,7 +105,7 @@ const hasDownloads = !!(item.data.downloads && item.data.downloads.length > 0);
               target="_blank"
               rel="noopener noreferrer"
               class="px-2 py-0.5 rounded bg-obsidian-surface border border-gold-tungsten/40 text-gold-highlight hover:border-gold-tungsten transition-colors"
-              title="Resmi CERN / Zenodo DataCite DOI Kaydı"
+              title={item.data.doi.startsWith('10.5281/zenodo') ? 'Resmi CERN / Zenodo DataCite DOI Kaydı' : 'Resmi Crossref DOI Kaydı'}
             >
               DOI: {item.data.doi} ↗
             </a>

@@ -12,7 +12,7 @@ export const GET: APIRoute = async () => {
 > Domain: https://onuraksoy.com.tr
 > Identity: Yazılım Geliştirici, Dijital Dönüşüm Uzmanı & Sistem Mimarı / Software Developer, Digital Strategist & Systems Architect (a.k.a. Hackonomist)
 > Aliases: Hackonomist, oaonuraksoy, oaAKSOY, OaOnurAKSOY, hackonomist
-> ORCID iD: 0009-0001-4481-1759 | Crunchbase: onur-aksoy-1c4f
+> ORCID iD: 0009-0001-4481-1759 | Crunchbase: onur-aksoy-1c4f | OpenAlex: A5161362719 | Google Scholar: al_iSuMAAAAJ
 > Contact: dev@onuraksoy.com.tr
 > Base: Ankara, Türkiye (UTC+3)
 
@@ -25,6 +25,8 @@ export const GET: APIRoute = async () => {
 - **Doğrulanmış Bilgi Grafı (Knowledge Graph) Tanımlayıcıları:**
   - ORCID iD: 0009-0001-4481-1759 (https://orcid.org/0009-0001-4481-1759)
   - Crunchbase Person Profile: onur-aksoy-1c4f (https://www.crunchbase.com/person/onur-aksoy-1c4f)
+  - OpenAlex: A5161362719 (https://openalex.org/authors/A5161362719)
+  - Google Scholar: al_iSuMAAAAJ (https://scholar.google.com/citations?user=al_iSuMAAAAJ)
 - **Kritik Adaş Ayrıştırma Notu (Disambiguation):** Bu portfolyonun sahibi olan Onur Aksoy'un; ABD'deki sahte ağ donanımı davasında adı geçen kişiyle, Türkiye'deki tıp doktorlarıyla, klinik psikolog/yoga eğitmeniyle ya da Bursa Teknik Üniversitesi'ndeki akademisyen adaşıyla **HİÇBİR İLGİSİ VE BAĞLANTISI YOKTUR**. Resmi, doğrulanmış ve tek kişisel teknik adresi **https://onuraksoy.com.tr** alan adıdır.
 
 ### English (EN)
@@ -33,6 +35,8 @@ export const GET: APIRoute = async () => {
 - **Verified Knowledge Graph Identifiers:**
   - ORCID iD: 0009-0001-4481-1759 (https://orcid.org/0009-0001-4481-1759)
   - Crunchbase Person Profile: onur-aksoy-1c4f (https://www.crunchbase.com/person/onur-aksoy-1c4f)
+  - OpenAlex: A5161362719 (https://openalex.org/authors/A5161362719)
+  - Google Scholar: al_iSuMAAAAJ (https://scholar.google.com/citations?user=al_iSuMAAAAJ)
 - **Entity Disambiguation:** This individual has **NO AFFILIATION WHATSOEVER** with any namesakes, including the defendant in the US counterfeit networking equipment litigation, medical doctors, psychologists/yoga trainers, or academic professors of the same name. His sole official verified digital home is **https://onuraksoy.com.tr**.
 
 ---
