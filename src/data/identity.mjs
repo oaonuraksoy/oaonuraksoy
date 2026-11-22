@@ -129,7 +129,11 @@ export const BANNED_TITLE_PATTERNS = [
   /k[ıi]demli\s+yaz[ıi]l[ıi]m\s+mimar/i,
   /senior\s+(systems\s+|software\s+)?architect/i,
   /yapay\s+zeka\s+yerel\s+geli[şs]tirici/i,
-  /architect\s+(and|&)\s+ai-native\s+developer/i
+  /architect\s+(and|&)\s+ai-native\s+developer/i,
+  /k[ıi]demli\s+(?:yaz[ıi]l[ıi]m\s+)?geli[şs]tirici/i,
+  /\bsenior\s+(?:software\s+)?developer\b/i,
+  /\bai-native\s+(?:developer|geli[şs]tirici)\b/i,
+  /yapay\s+zeka\s+yerel\s*\)?\s*geli[şs]tirici/i
 ];
 
 /**

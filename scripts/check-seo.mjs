@@ -11,7 +11,7 @@
  *  K6  canonical = sayfanın kendi URL'si; hreflang tr/en/x-default eksiksiz ve karşılıklı.
  *  K7  Sayfa başına tek <h1> ve tek <main>.
  *  K8  Dondurulmuş sitemap dosyaları mevcut; robots.txt bunları listeler; sitemap-0.xml ile
- *      dist/ HTML sayfaları birebir örtüşür.
+ *      dist/ HTML sayfaları birebir örtüşür. K8b: rss.xml ve tüm sitemap XML dosyaları iyi biçimlendirilmiştir.
  *  K9  Kaynak kodda build anı tarihi (new Date() → lastmod/dateModified/pubDate) üretilemez.
  *  K10 Sayfalar arası @id değişmezliği & ProfessionalService sameAs yasağı.
  *  K11 Sayfa tipi ayrımı (ProfilePage, AboutPage, ContactPage, Book, FAQPage yasağı) & teklif kanibalizm engeli.
@@ -408,6 +408,48 @@ if (fs.existsSync(path.join(DIST, 'sitemap-0.xml'))) {
   const locs = new Set([...fs.readFileSync(path.join(DIST, 'sitemap-0.xml'), 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]));
   for (const url of pages.keys()) if (!locs.has(url)) fail('sitemap-0.xml', `K8 sayfa site haritasında yok: ${url}`);
   for (const loc of locs) if (!pages.has(loc)) fail('sitemap-0.xml', `K8 haritadaki URL'nin sayfası yok: ${loc}`);
+}
+
+// ── K8b: rss.xml ve sitemap XML iyi biçimlendirme (well-formedness) kapısı ──
+const xmlFilesToCheck = [...FROZEN_SITEMAPS, 'rss.xml'];
+if (!fs.existsSync(path.join(DIST, 'rss.xml'))) {
+  fail('dist', 'K8b rss.xml eksik');
+}
+for (const xmlName of xmlFilesToCheck) {
+  const xmlPath = path.join(DIST, xmlName);
+  if (!fs.existsSync(xmlPath)) continue;
+  const rawXml = fs.readFileSync(xmlPath, 'utf8');
+  const trimmedXml = rawXml.replace(/^\uFEFF/, '').trimStart();
+  if (!trimmedXml.startsWith('<?xml')) {
+    fail(xmlName, 'K8b XML bildirimi (<?xml) ile başlamıyor');
+  }
+  const strippedXml = rawXml
+    .replace(/<!\[CDATA\[[\s\S]*?\]\]>/g, '')
+    .replace(/<!--[\s\S]*?-->/g, '');
+  if (/&(?!(?:amp|lt|gt|quot|apos|#\d+|#x[0-9a-fA-F]+);)/.test(strippedXml)) {
+    fail(xmlName, 'K8b geçersiz/kaçışsız & karakteri tespit edildi');
+  }
+  const stack = [];
+  let xmlBalanceOk = true;
+  for (const m of strippedXml.matchAll(/<(\/?)([^\s!?/>][^>\s/]*)([^>]*)>/g)) {
+    const isClose = m[1] === '/';
+    const tagName = m[2];
+    const tail = m[3] || '';
+    const isSelfClose = !isClose && /\/\s*$/.test(tail);
+    if (isClose) {
+      const expected = stack.pop();
+      if (expected !== tagName) {
+        fail(xmlName, `K8b XML etiket dengesi bozuk: beklenen </${expected || 'EOF'}>, bulunan </${tagName}>`);
+        xmlBalanceOk = false;
+        break;
+      }
+    } else if (!isSelfClose) {
+      stack.push(tagName);
+    }
+  }
+  if (xmlBalanceOk && stack.length > 0) {
+    fail(xmlName, `K8b XML etiket dengesi bozuk: kapanmamış etiket(ler) [${stack.join(', ')}]`);
+  }
 }
 
 // ── K9: build anı tarihleri ─────────────────────────────────────────────────

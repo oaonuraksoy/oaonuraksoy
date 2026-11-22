@@ -84,9 +84,9 @@ ${item.categories.map((c) => `      <category>${xmlEscape(c)}</category>`).join(
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
-    <title>Onur Aksoy — Yayınlar ve Vaka Analizleri</title>
+    <title>${xmlEscape('Onur Aksoy — Yayınlar ve Vaka Analizleri')}</title>
     <link>${SITE_URL}/</link>
-    <description>Onur Aksoy (a.k.a. Hackonomist) — ${PERSON.jobTitle.tr}: teknik yayınlar, mimari makaleler ve proje vaka analizleri (TR/EN).</description>
+    <description>${xmlEscape(`Onur Aksoy (a.k.a. Hackonomist) — ${PERSON.jobTitle.tr}: teknik yayınlar, mimari makaleler ve proje vaka analizleri (TR/EN).`)}</description>
     <language>tr-TR</language>
     <lastBuildDate>${new Date(latestChange).toUTCString()}</lastBuildDate>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />

@@ -1,7 +1,7 @@
 ---
 title: "Kurumsal Sesli Yapay Zeka Santral (PBX/SIP) ve İzole RAG Mimarisi: Veri Sızdırmadan Otonom Çağrı ve Bilgi Yönetimi"
 description: "Klasik tuşlamalı IVR ve güvensiz bulut sohbet botlarının ötesinde; düşük gecikmeli SIP/RTP sesli yapay zeka santral asistanları, izole kurumsal RAG vektör hatları ve deterministik MCP yönetişimi."
-seoTitle: "Kurumsal Sesli AI Santral ve İzole RAG"
+seoTitle: "Sesli Yapay Zeka Santral ve İzole RAG"
 seoDescription: "Şirket verisini dış API eğitim havuzlarına açmadan çalışan SIP/PBX sesli yapay zeka santral asistanları, izole RAG ve deterministik MCP iş akışı rehberi."
 pubDate: 2026-11-16
 lang: "tr"
