@@ -171,7 +171,7 @@ export const BOOK_YAPAY_ZEKA = {
   ekygmPdfId: '1478424',
   ekygmEpubId: '1478621',
   eydesDepositorId: '250372',
-  googlePlayBooksId: 'aVsrEgAAQBAJ',
+  googlePlayBooksId: 'aVsrEgAAQBAJ', // Hesap ön politika incelemesinde; HTTP 200 dönene kadar kamuya açık vitrinde gizli
   appleBooksId: '6833560917',
   koboId: '366586ec-5429-4e2b-ac88-5720a0ad9f0a',
   bookEdition: '1',

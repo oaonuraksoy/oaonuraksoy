@@ -86,7 +86,7 @@ Temel Teknik Prensipler:
 - **Dil & Format:** Türkçe (Türk Alfabesi), Elektronik Kitap (PDF & EPUB 3.0), Ücretli Erişim (49,90 TL), Erişime Açılma: 11.11.2026
 - **Resmi ISBN-13 Tescili (T.C. Kültür ve Turizm Bakanlığı EKYGM):** PDF ISBN: 978-625-00-4997-6 (EKYGM No: 1478424) | EPUB ISBN: 978-625-00-5000-2 (EKYGM No: 1478621)
 - **Millî Kütüphane Derleme & Arşiv:** EYDeS / Kaşif Elektronik Yayın Derleme Sistemi (Mükellef No: 250372)
-- **Mağaza Katalog Kimlikleri:** Google Play Kitaplar ID: aVsrEgAAQBAJ | Apple Books ID: 6833560917 | Rakuten Kobo ID: 366586ec-5429-4e2b-ac88-5720a0ad9f0a
+- **Mağaza Katalog Kimlikleri:** Apple Books ID: 6833560917 | Rakuten Kobo ID: 366586ec-5429-4e2b-ac88-5720a0ad9f0a | Google Play Kitaplar: Ön İncelemede
 - **Ücretsiz Önizleme (16 Sayfa PDF):** https://onuraksoy.com.tr/books/yapay-zeka-sizi-tanimiyor-ucretsiz-onizleme.pdf
 - **Kapak Görseli:** https://onuraksoy.com.tr/images/books/yapay-zeka-sizi-tanimiyor-kapak.webp
 - **Kavramsal Özet & Odak:**
