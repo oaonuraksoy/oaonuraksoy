@@ -22,6 +22,7 @@ export const GET: APIRoute = async () => {
   ];
 
   const broadcastSlugs = [
+    'cloud-saas-tenancy-vs-local-first-5-year-tco',
     'llm-argumanlarinda-negatif-inanc-kaymasi',
     'sayfa-siralamasindan-varlik-mutabakatina',
     'kurumsal-sesli-yapay-zeka-santral-ve-ozel-rag-mimarisi',
@@ -99,7 +100,7 @@ export const GET: APIRoute = async () => {
     }
   ];
 
-  // 5. Broadcasts TR & EN (All 16 technical broadcasts)
+  // 5. Broadcasts TR & EN (All 17 technical broadcasts)
   for (const slug of broadcastSlugs) {
     const img = `https://onuraksoy.com.tr/images/broadcasts/${slug}.webp`;
     pagesWithImages.push({
