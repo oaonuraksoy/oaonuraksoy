@@ -99,6 +99,10 @@
     "last": "2026-11-10T17:43:29+03:00",
     "first": "2026-11-04T23:19:08+03:00"
   },
+  "src/content/broadcasts/en/timp-llm-kodu-diferansiyel-mutasyon-dogrulama.md": {
+    "last": "2026-11-24T12:00:00+03:00",
+    "first": "2026-11-24T12:00:00+03:00"
+  },
   "src/content/broadcasts/en/vaultwarden-kurulumu.md": {
     "last": "2026-11-05T00:25:50+03:00",
     "first": "2026-11-03T01:02:05+03:00"
@@ -166,6 +170,10 @@
   "src/content/broadcasts/tr/sub-50ms-global-b2b-portals-edge-zero-js.md": {
     "last": "2026-11-10T17:43:29+03:00",
     "first": "2026-11-04T23:19:08+03:00"
+  },
+  "src/content/broadcasts/tr/timp-llm-kodu-diferansiyel-mutasyon-dogrulama.md": {
+    "last": "2026-11-24T12:00:00+03:00",
+    "first": "2026-11-24T12:00:00+03:00"
   },
   "src/content/broadcasts/tr/vaultwarden-kurulumu.md": {
     "last": "2026-11-05T00:25:50+03:00",
@@ -316,7 +324,7 @@
     "first": "2026-11-02T19:15:15+03:00"
   },
   "src/pages/sitemap-images.xml.ts": {
-    "last": "2026-11-24T03:00:00+03:00",
+    "last": "2026-12-07T02:00:00+03:00",
     "first": "2026-09-27T15:00:36+03:00"
   },
   "src/pages/sitemap-video.xml.ts": {
