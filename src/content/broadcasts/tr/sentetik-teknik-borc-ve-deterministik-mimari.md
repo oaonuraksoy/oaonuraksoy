@@ -1,8 +1,8 @@
 ---
 title: "Hız İllüzyonu: Sentetik Teknik Borç, Sessiz Durum Kayması ve Derleme Zamanı Değişmez Kapıları"
 description: "Stokastik kod üretiminde ortaya çıkan sentetik teknik borç olgusunun matematiksel analizi, sessiz durum kayması (silent state drift), asimetrik üretici-denetçi izolasyonu ve derleme zamanı değişmez doğrulama kapılarıyla deterministik sistem mimarisi."
-seoTitle: "Sentetik Teknik Borç ve Deterministik Mimari"
-seoDescription: "Stokastik kod sentezinde oluşan sentetik teknik borcu, sessiz durum kaymasını ve derleme zamanı değişmez doğrulama kapılarını inceleyen mimari analiz."
+seoTitle: "Deterministik Mimari Nedir? Sentetik Borç"
+seoDescription: "Deterministik mimari nedir? Yapay zeka kodunda sessiz durum kaymasını %0'a indiren 5 kademeli derleme kapıları ve 3.18x hız artışı verileri (DOI)."
 pubDate: 2026-11-15
 lang: "tr"
 ref: "sentetik-teknik-borc-ve-deterministik-mimari"
@@ -25,6 +25,8 @@ downloads:
     driveUrl: "/papers/Onur_Aksoy_Synthetic_Technical_Debt_Compile_Time_Invariant_Gates_2026.pdf"
     hash: "sha256:2431258834260a543c7a03cc48e5ed94c8485832a863614a55243be836bc0255"
 faqs:
+  - question: "Deterministik mimari nedir ve yazılım sistemlerinde ne sağlar?"
+    answer: "Deterministik mimari, aynı girdi ve sistem durumunda her zaman aynı doğrulanabilir çıktıyı üreten; katı tip sözleşmeleri, izole durum makineleri ve derleme zamanı değişmez kapıları üzerine kurulu mühendislik yaklaşımıdır. Olasılıksal yapay zeka çıktılarının neden olduğu sessiz durum kaymasını sıfırlayarak öngörülebilir ve denetlenebilir üretim sistemleri sağlar."
   - question: "Klasik teknik borç ile sentetik teknik borç arasındaki temel fark nedir?"
     answer: "Klasik teknik borç, yazılım ekiplerinin teslim takvimine yetişmek için bilinçli, sınırları belirli ve dokümante edilmiş mimari ödünler vermesidir. Sentetik teknik borç ise olasılıksal kod üretim motorlarının görünüşte kusursuz sözdizimi üretirken arayüz sözleşmelerini sessizce aşındırması, gizli tip esnetmeleri yapması ve öngörülemeyen geçişli bağımlılıklar sokmasıyla oluşur. Kasıtlı olmadığı için dokümante edilmez ve sistem genelinde kümülatif olarak katlanır."
   - question: "Birim testlerin başarıyla geçmesi neden sessiz durum kaymasını engellemeye yetmez?"
