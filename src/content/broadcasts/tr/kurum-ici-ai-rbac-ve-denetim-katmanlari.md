@@ -37,18 +37,20 @@ flowchart LR
         P2["PII Maskeleme (KVKK md. 9)"]
         P3["Okuma ve Yazma Arac Ayrimi"]
         P4["Insan Onay Kapisi (Yuksek Risk)"]
-        U1 --> P1 --> P2 --> P3
+        P1 --> P2 --> P3
         P3 --> P4
     end
 
     subgraph Sistem["3. Kurumsal Cekirdek ve Iz"]
         S1["Logo / Mikro / SAP / PostgreSQL API"]
         S2["Append-Only Denetim Logu (Audit)"]
-        P3 --> S1
-        P4 --> S1
-        P1 --> S2
-        P3 --> S2
     end
+
+    U1 --> P1
+    P3 --> S1
+    P4 --> S1
+    P1 --> S2
+    P3 --> S2
 ```
 
 ---

@@ -37,18 +37,20 @@ flowchart LR
         P2["Deterministic PII Masking"]
         P3["Read vs Write Tool Split"]
         P4["Human Approval Gate (High Risk)"]
-        U1 --> P1 --> P2 --> P3
+        P1 --> P2 --> P3
         P3 --> P4
     end
 
     subgraph Core["3. Enterprise Core & Audit"]
         S1["ERP / PostgreSQL Validated APIs"]
         S2["Append-Only Immutable Audit Log"]
-        P3 --> S1
-        P4 --> S1
-        P1 --> S2
-        P3 --> S2
     end
+
+    U1 --> P1
+    P3 --> S1
+    P4 --> S1
+    P1 --> S2
+    P3 --> S2
 ```
 
 ---
